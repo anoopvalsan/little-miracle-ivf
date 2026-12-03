@@ -17,3 +17,5 @@ Supply and verify the clinic’s phone, address, opening hours, doctor credentia
 ## Assets
 
 Photograph: https://images.unsplash.com/photo-1522771930-78848d9293e8 (image source: images.unsplash.com/photo-1522771930-78848d9293e8). Illustrative image; no patient or treatment outcome implied. Fonts: DM Sans and Manrope from Google Fonts. Icons and brand mark are SVGs included in the source.
+
+Hero photograph: https://images.unsplash.com/photo-1555252333-9f8e92e65df9. Illustrative newborn feet, not a clinic patient or implied treatment outcome. Brand accents: #0796e5 and #ac4e8d.
